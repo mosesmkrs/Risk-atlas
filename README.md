@@ -22,7 +22,8 @@ python -m uvicorn app.main:app --reload --port 8000
 cd frontend
 npm install
 npm run dev
-```
+```python -m venv .venv
+
 
 Open http://localhost:5173
 
